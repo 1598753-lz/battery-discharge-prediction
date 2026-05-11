@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.generate_screenshot.py
+terminal_screenshot.png
+.DS_Store
